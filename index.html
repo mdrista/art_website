@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paintings by [Grandma's Name]</title>
+  <meta name="description" content="A gallery of paintings by [Grandma's Name].">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-name" href="index.html">[Grandma's Name] · Paintings</a>
+    <nav>
+      <a href="index.html" aria-current="page">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- FEATURED PAINTING: change the image, title, details and blurb below -->
+    <section class="featured">
+      <a class="featured-image" href="images/painting-1.svg">
+        <img src="images/painting-1.svg" alt="Morning on the Hill">
+      </a>
+      <div class="featured-text">
+        <p class="eyebrow">Featured painting</p>
+        <h1>Morning on the Hill</h1>
+        <p class="painting-details">Oil on canvas · 60 × 45 cm · 1998</p>
+        <p>Painted from the back porch one autumn morning. A few lines here about why this one is special.</p>
+        <a class="button" href="images/painting-1.svg">View painting</a>
+      </div>
+    </section>
+
+    <section class="gallery-section">
+      <h2>The Gallery</h2>
+      <!-- GALLERY: to add a painting, copy one <figure> block and change its details.
+           The story line is optional. Paintings show in the order they appear here. -->
+      <div class="gallery">
+      <figure class="painting">
+        <a href="images/painting-1.svg">
+          <img src="images/painting-1.svg" alt="Morning on the Hill" loading="lazy">
+        </a>
+        <figcaption>
+          <h3>Morning on the Hill</h3>
+          <p class="painting-details">Oil on canvas · 60 × 45 cm · 1998</p>
+          <p class="painting-story">Painted from the back porch one autumn morning.</p>
+        </figcaption>
+      </figure>
+      <figure class="painting">
+        <a href="images/painting-2.svg">
+          <img src="images/painting-2.svg" alt="The Old Gate" loading="lazy">
+        </a>
+        <figcaption>
+          <h3>The Old Gate</h3>
+          <p class="painting-details">Watercolour · 30 × 40 cm · 2004</p>
+        </figcaption>
+      </figure>
+      <figure class="painting">
+        <a href="images/painting-3.svg">
+          <img src="images/painting-3.svg" alt="Harvest Fields" loading="lazy">
+        </a>
+        <figcaption>
+          <h3>Harvest Fields</h3>
+          <p class="painting-details">Acrylic on board · 50 × 40 cm · 2009</p>
+          <p class="painting-story">A gift for a friend's anniversary.</p>
+        </figcaption>
+      </figure>
+      <figure class="painting">
+        <a href="images/painting-4.svg">
+          <img src="images/painting-4.svg" alt="Blue Hour" loading="lazy">
+        </a>
+        <figcaption>
+          <h3>Blue Hour</h3>
+          <p class="painting-details">Oil on canvas · 50 × 50 cm · 2012</p>
+        </figcaption>
+      </figure>
+      <figure class="painting">
+        <a href="images/painting-5.svg">
+          <img src="images/painting-5.svg" alt="Low Tide" loading="lazy">
+        </a>
+        <figcaption>
+          <h3>Low Tide</h3>
+          <p class="painting-details">Watercolour · 40 × 28 cm · 2015</p>
+          <p class="painting-story">Started on holiday, finished at home.</p>
+        </figcaption>
+      </figure>
+      <figure class="painting">
+        <a href="images/painting-6.svg">
+          <img src="images/painting-6.svg" alt="Garden Path" loading="lazy">
+        </a>
+        <figcaption>
+          <h3>Garden Path</h3>
+          <p class="painting-details">Acrylic on canvas · 30 × 40 cm · 2017</p>
+        </figcaption>
+      </figure>
+      <figure class="painting">
+        <a href="images/painting-7.svg">
+          <img src="images/painting-7.svg" alt="Summer Paddock" loading="lazy">
+        </a>
+        <figcaption>
+          <h3>Summer Paddock</h3>
+          <p class="painting-details">Oil on board · 45 × 35 cm · 2020</p>
+        </figcaption>
+      </figure>
+      <figure class="painting">
+        <a href="images/painting-8.svg">
+          <img src="images/painting-8.svg" alt="Evening Harbour" loading="lazy">
+        </a>
+        <figcaption>
+          <h3>Evening Harbour</h3>
+          <p class="painting-details">Watercolour · 40 × 40 cm · 2023</p>
+        </figcaption>
+      </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© [Grandma's Name]</span>
+    <span>All paintings by [Grandma's Name]</span>
+  </footer>
+
+  <!-- Pop-up viewer, filled in by js/gallery.js -->
+  <dialog class="viewer" aria-label="Painting viewer">
+    <button class="viewer-close" type="button" aria-label="Close">✕</button>
+    <button class="viewer-prev" type="button" aria-label="Previous painting">‹</button>
+    <div class="viewer-body">
+      <img class="viewer-image" src="" alt="">
+      <div class="viewer-text">
+        <h2 class="viewer-title"></h2>
+        <p class="viewer-details"></p>
+        <p class="viewer-story"></p>
+      </div>
+    </div>
+    <button class="viewer-next" type="button" aria-label="Next painting">›</button>
+  </dialog>
+
+  <script src="js/gallery.js"></script>
+</body>
+</html>
